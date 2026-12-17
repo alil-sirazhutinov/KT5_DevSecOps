@@ -2,7 +2,7 @@
 
 Через один адрес `http://localhost:8080` можно создать задачу, получить список и отметить выполненное. Запросы принимает nginx. За ним работают две копии Tasks API, PostgreSQL 16 и Redis 7.
 
-[Описание и схемы C4](architecture.md) · [Схема контейнеров](diagrams/c4-container.png) · [Образ API в Docker Hub](https://hub.docker.com/r/alil1/devops-kt4-api/tags)
+[Описание и схемы C4](architecture.md) · [Схема контейнеров](diagrams/c4-container.png) · [Образ API в Docker Hub](https://hub.docker.com/r/alil1/devops-kt5-api/tags)
 
 ## Первый запуск
 
@@ -86,4 +86,4 @@ curl http://localhost:8080/tasks
 docker compose --env-file ../.env down
 ```
 
-У отдельного стенда свой том PostgreSQL. Основной Compose всегда использует образ `alil1/devops-kt4-api:1.0` из реестра.
+У отдельного стенда свой том PostgreSQL. Основной Compose всегда использует образ `alil1/devops-kt5-api:1.0` из реестра.
