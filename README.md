@@ -9,8 +9,8 @@
 Нужны Docker с Compose 2.20.2 или новее, Bash, curl и свободный порт 8080. Команды выполняются из корня репозитория.
 
 ```bash
-git clone https://github.com/alil-sirazhutinov/devops-arch.git
-cd devops-arch
+git clone https://github.com/alil-sirazhutinov/KT5_DevSecOps.git
+cd KT5_DevSecOps
 cp -n .env.example .env
 chmod 600 .env
 ```
